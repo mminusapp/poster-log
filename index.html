@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ポスターログ サポート</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+  :root { --bg: #fafafa; --fg: #1a1a1a; --muted: #6b6b6b; --border: #e5e5e5; --accent: #6838d0; --surface: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #141414; --fg: #e8e8e8; --muted: #999; --border: #2a2a2a; --accent: #b79cf2; --surface: #1c1c1c; color-scheme: dark; } }
+  :root[data-theme="dark"] { --bg: #141414; --fg: #e8e8e8; --muted: #999; --border: #2a2a2a; --accent: #b79cf2; --surface: #1c1c1c; color-scheme: dark; }
+  body { background: var(--bg); color: var(--fg); font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.8; padding-inline: 24px; padding-block: 0; max-width: 640px; margin: 0 auto; }
+  .header { padding-top: 48px; padding-bottom: 32px; border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+  .app-name { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; margin: 0 0 4px; }
+  .app-name span { color: var(--accent); }
+  .subtitle { font-size: 14px; color: var(--muted); margin: 0; }
+  .updated { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  h2 { font-size: 17px; font-weight: 700; margin: 0 0 12px; text-wrap: balance; }
+  section { margin-bottom: 36px; }
+  p { font-size: 14px; margin: 0 0 12px; color: var(--fg); }
+  ul { font-size: 14px; padding-left: 20px; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 16px 0; }
+  .data-table th, .data-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  .data-table th { font-weight: 500; color: var(--muted); font-size: 11px; letter-spacing: 0.5px; text-transform: uppercase; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 4px; background: var(--accent); color: #fff; }
+  .contact { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin-top: 8px; }
+  .contact p { margin: 0; }
+  .footer { border-top: 1px solid var(--border); padding: 24px 0 48px; margin-top: 40px; }
+  .footer p { font-size: 12px; color: var(--muted); margin: 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="app-name">ポスター<span>ログ</span></h1>
+  <p class="subtitle">サポート</p>
+</div>
+
+<section><h2>このアプリについて</h2><p>ポスターログは、ポスターを貼った場所を写真つきで記録する iPhone アプリです。撮影すると、その場所の位置と住所が自動で記録されます。地主さんや管理者の許可の有無、他の議員のポスターに重ねているのか、土台のボードを置かせてもらっているのか、といったことも一緒に残せます。仲間を招待すると、同じ記録を iCloud でみんなで共有できます。</p></section>
+<section><h2>使い方</h2><ul>
+<li>はじめに「新しいグループを作る」で、誰のためのポスターかの名前を決めます。</li>
+<li>画面下のカメラのボタンでポスターを撮影します。位置と住所は自動で入ります。</li>
+<li>地主・管理者の許可（あり・なし・不明）と、設置のしかたを選んで「保存」を押します。</li>
+<li>「一覧」では、記録を新しい順に見られます。「要確認」で、許可がない・不明の場所だけを絞り込めます。詳細画面から Google マップを開けます。</li>
+<li>「地図」では、記録した場所をピンで見られます。許可の状態ごとに色が変わります。</li>
+<li>撤去したら、詳細画面で「撤去済み」にします。</li>
+<li>「グループ」画面の「仲間を招待する」から招待リンクを送ると、相手がタップして参加できます。記録は自動で同期されます。</li></ul></section>
+<section><h2>貼る前の注意</h2><ul>
+<li>貼る場所の所有者・管理者の許可を得てから掲示します。</li>
+<li>他の議員のポスターに重ねる場合は、その議員（陣営）の了承を得た場合だけにします。</li>
+<li>電柱・信号機・ガードレールなど、公共物や道路上への無断掲示はしません。</li>
+<li>屋外広告物条例や公職選挙法などの決まりは、地域や時期によって異なります。迷ったときは、自治体や選挙管理委員会、所属政党の事務局に確認してください。</li>
+<li>これは一般的な注意書きであり、法的な助言ではありません。</li></ul></section>
+<section><h2>うまくいかないとき</h2><ul>
+<li><strong>住所が入らない</strong> — 電波の弱い場所では、住所を取得できないことがあります。手入力で直せます。</li>
+<li><strong>位置が記録されない</strong> — 「設定」アプリの「ポスターログ」で、位置情報を「このAppの使用中のみ許可」にしてください。</li>
+<li><strong>同期されない</strong> — 「設定」アプリで iCloud にサインインしているか確認してください。「グループ」画面の「今すぐ同期」も試してください。</li>
+<li><strong>招待リンクを開いても参加できない</strong> — 相手も iCloud にサインインしている必要があります。リンクは、招待された本人の Apple ID でだけ開けます。</li></ul></section>
+<section><h2>お問い合わせ</h2><p>アプリについてのご質問や不具合のご報告は、以下までご連絡ください。</p><div class="contact"><p>m.minus.app@gmail.com</p></div></section>
+<section><h2>関連ページ</h2><ul><li><a href="privacy.html" style="color:var(--accent)">プライバシーポリシー</a></li></ul></section>
+<div class="footer"><p>© 2026 Kosuke Okahara</p></div>
+</body>
+</html>
